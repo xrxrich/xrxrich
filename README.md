@@ -3,7 +3,7 @@
 </h1>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00F7FF,100:F700FF&height=120&section=header&text=XRX-RICH&fontSize=42&fontColor=ffffff&fontAlign=50&fontAlignY=38&desc=FiveM%20%7C%20Scripts%20%7C%20Optimization&descAlign=50&descAlignY=62&animation=fadeIn" alt="banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00F7FF,100:F700FF&height=120&section=header&text=XRX-SCRIPTS&fontSize=42&fontColor=ffffff&fontAlign=50&fontAlignY=38&desc=FiveM%20%7C%20Scripts%20%7C%20Optimization&descAlign=50&descAlignY=62&animation=fadeIn" alt="banner" />
 </p>
 
 ---
