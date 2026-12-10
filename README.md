@@ -64,7 +64,3 @@ local developer = {
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=4000&pause=1000&color=F700FF&center=true&vCenter=true&width=620&lines=I+don't+just+make+scripts...;I+build+experiences." alt="footer" />
 </p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F700FF,50:00F7FF,100:0d1117&height=110&section=footer" alt="footer wave" />
-</p>
