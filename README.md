@@ -57,16 +57,16 @@ xrx@fivem:~$ _
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=xrxscripts&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=00F7FF&icon_color=F700FF&text_color=c9d1d9&ring_color=6F42C1" />
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=xrxscripts&layout=compact&hide_border=true&langs_count=8&bg_color=0d1117&title_color=00F7FF&text_color=c9d1d9&border_color=6F42C1" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=xrxrich&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=00F7FF&icon_color=F700FF&text_color=c9d1d9&ring_color=6F42C1" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=xrxrich&layout=compact&hide_border=true&langs_count=8&bg_color=0d1117&title_color=00F7FF&text_color=c9d1d9&border_color=6F42C1" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=xrxscripts&hide_border=true&background=0d1117&stroke=6F42C1&ring=00F7FF&fire=F700FF&currStreakLabel=00F7FF&sideLabels=c9d1d9&dates=8b949e" />
+<img src="https://streak-stats.demolab.com?user=xrxrich&hide_border=true&background=0d1117&stroke=6F42C1&ring=00F7FF&fire=F700FF&currStreakLabel=00F7FF&sideLabels=c9d1d9&dates=8b949e" />
 
 <br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=xrxscripts&bg_color=0d1117&color=00F7FF&line=F700FF&point=6F42C1&area=true&hide_border=true&custom_title=Contribution%20Activity" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=xrxrich&bg_color=0d1117&color=00F7FF&line=F700FF&point=6F42C1&area=true&hide_border=true&custom_title=Contribution%20Activity" />
 
 </div>
 
@@ -76,7 +76,7 @@ xrx@fivem:~$ _
 ## <img src="https://img.shields.io/badge/-Contribution_Snake-0d1117?style=flat-square&logo=python&logoColor=00F7FF&labelColor=000000" />
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/xrxscripts/xrxscripts/output/snake-dark.svg" alt="Contribution Snake" width="100%" />
+  <img src="https://raw.githubusercontent.com/xrxrich/xrxrich/output/snake-dark.svg" alt="Contribution Snake" width="100%" />
 </div>
 
 ---
@@ -107,8 +107,8 @@ xrx@fivem:~$ _
   <a href="https://xrx-script.tebex.io">
     <img src="https://img.shields.io/badge/Tebex-Store-FF6A00?style=for-the-badge&logo=shopify&logoColor=white"/>
   </a>
-  <a href="https://github.com/xrxscripts?tab=followers">
-    <img src="https://img.shields.io/github/followers/xrxscripts?style=for-the-badge&logo=github&logoColor=white&labelColor=000000&color=00F7FF"/>
+  <a href="https://github.com/xrxrich?tab=followers">
+    <img src="https://img.shields.io/github/followers/xrxrich?style=for-the-badge&logo=github&logoColor=white&labelColor=000000&color=00F7FF"/>
   </a>
 </p>
 
@@ -121,7 +121,7 @@ xrx@fivem:~$ _
 
   <br/><br/>
 
-  <img src="https://komarev.com/ghpvc/?username=xrxscripts&label=PROFILE+VIEWS&color=00f7ff&style=for-the-badge"/>
+  <img src="https://komarev.com/ghpvc/?username=xrxrich&label=PROFILE+VIEWS&color=00f7ff&style=for-the-badge"/>
 
   <br/><br/>
 
