@@ -2,10 +2,6 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=38&duration=2800&pause=800&color=00F7FF&center=true&vCenter=true&width=820&lines=%F0%9F%91%8B+Hi%2C+I'm+XRX-SCRIPTS;FiveM+Server+Developer;Custom+Script+Creator;Server+Optimization+%26+Builder;Building+Immersive+RP+Servers" alt="XRX-SCRIPTS" />
 </h1>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00F7FF,100:F700FF&height=120&section=header&text=XRX-RICH&fontSize=42&fontColor=ffffff&fontAlign=50&fontAlignY=38&desc=FiveM%20%7C%20Scripts%20%7C%20Optimization&descAlign=50&descAlignY=62&animation=fadeIn" alt="banner" />
-</p>
-
 ---
 
 ## ⚡ About Me
