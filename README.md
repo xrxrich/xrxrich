@@ -2,6 +2,12 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=38&duration=2800&pause=800&color=00F7FF&center=true&vCenter=true&width=820&lines=%F0%9F%91%8B+Hi%2C+I'm+XRX-SCRIPTS;FiveM+Server+Developer;Custom+Script+Creator;Server+Optimization+%26+Builder;Building+Immersive+RP+Servers" alt="XRX-SCRIPTS" />
 </h1>
 
+<p align="center">
+<img src="https://images.squarespace-cdn.com/content/v1/5769fc401b631bab1addb2ab/1541580611624-TE64QGKRJG8SWAIUS7NS/ke17ZwdGBToddI8pDm48kPoswlzjSVMM-SxOp7CV59BZw-zPPgdn4jUwVcJE1ZvWQUxwkmyExglNqGp0IvTJZamWLI2zvYWH8K3-s_4yszcp2ryTI0HqTOaaUohrI8PI6FXy8c9PWtBlqAVlUS5izpdcIXDZqDYvprRqZ29Pw0o/coding-freak.gif" 
+  height=400 width=400" 
+  /> 
+</p>
+
 ---
 
 ## ⚡ About Me
