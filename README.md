@@ -6,11 +6,6 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00F7FF,100:F700FF&height=120&section=header&text=XRX-RICH&fontSize=42&fontColor=ffffff&fontAlign=50&fontAlignY=38&desc=FiveM%20%7C%20Scripts%20%7C%20Optimization&descAlign=50&descAlignY=62&animation=fadeIn" alt="banner" />
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=xrxscripts&label=PROFILE%20VIEWS&color=00F7FF&style=for-the-badge" alt="profile views" />
-  <img src="https://img.shields.io/badge/DEVELOPER-PROGRAM%20MEMBER-00F7FF?style=for-the-badge&labelColor=0d1117" alt="dev program" />
-</p>
-
 ---
 
 ## ⚡ About Me
@@ -26,10 +21,10 @@ local developer = {
 }
 ```
 
-- 🚀 **FiveM Server Developer** — full end-to-end server builds  
-- 🎮 **Custom Script Creator** — tailored mechanics & systems  
-- ⚙️ **Server Optimization** — performance, resmon & stability tuning  
-- 🛠️ **Server Builder** — frameworks, integrations & deployment  
+- 🚀 **FiveM Server Developer**
+- 🎮 **Custom Script Creator**
+- ⚙️ **Server Optimization**
+- 🛠️ **Server Builder**
 
 💡 I create **high-performance, immersive, and fully customized FiveM servers.**
 
