@@ -1,16 +1,16 @@
 <div align="center">
 
-<!-- ── NEON HEADER ───────────────────────────────────────────── -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0d1117,50:00f7ff,100:f700ff&text=XRX-SCRIPTS&fontColor=ffffff&fontSize=60&fontAlignY=38&desc=FiveM%20Developer%20%E2%80%A2%20System%20Builder&descAlignY=58&descSize=18&animation=twinkling" />
+<!-- ── HEADER ────────────────────────────────────────────────── -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:000000,55:008F11,100:00FF41&text=XRX-SCRIPTS&fontColor=ffffff&fontSize=58&fontAlignY=38&desc=FiveM%20Developer%20%E2%80%A2%20System%20Builder&descAlignY=58&descSize=18&animation=twinkling" />
 
 <h1>
-  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=32&duration=2500&pause=600&color=00F7FF&center=true&vCenter=true&width=800&lines=%F0%9F%91%8B+Hi%2C+I'm+XRX-SCRIPTS;FiveM+Developer+%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB;Custom+Scripts+%F0%9F%92%BB;Server+Optimization+%F0%9F%9A%80;Building+Immersive+RP+Servers" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&duration=2500&pause=600&color=00FF41&center=true&vCenter=true&width=800&lines=%3E+Hi%2C+I'm+XRX-SCRIPTS;%3E+FiveM+Developer+%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB;%3E+Custom+Scripts+%F0%9F%92%BB;%3E+Server+Optimization+%F0%9F%9A%80;%3E+Building+Immersive+RP+Servers" />
 </h1>
 
 <p align="center">
   <img src="https://images.squarespace-cdn.com/content/v1/5769fc401b631bab1addb2ab/1541580611624-TE64QGKRJG8SWAIUS7NS/ke17ZwdGBToddI8pDm48kPoswlzjSVMM-SxOp7CV59BZw-zPPgdn4jUwVcJE1ZvWQUxwkmyExglNqGp0IvTJZamWLI2zvYWH8K3-s_4yszcp2ryTI0HqTOaaUohrI8PI6FXy8c9PWtBlqAVlUS5izpdcIXDZqDYvprRqZ29Pw0o/coding-freak.gif"
-       height="340"
-       style="border-radius:14px;box-shadow:0 0 24px #00f7ff88;" />
+       height="320"
+       style="border-radius:14px;box-shadow:0 0 24px #00FF4188;" />
 </p>
 
 </div>
@@ -18,17 +18,17 @@
 ---
 
 <!-- ── TERMINAL ABOUT ────────────────────────────────────────── -->
-## <img src="https://img.shields.io/badge/-About_Me-0d1117?style=flat-square&logo=gnubash&logoColor=00F7FF&labelColor=000000" />
+## <img src="https://img.shields.io/badge/-About_Me-05080a?style=flat-square&logo=gnubash&logoColor=00FF41&labelColor=000000" />
 
 ```bash
 xrx@fivem:~$ whoami
 > XRX-SCRIPTS  ::  FiveM Server Developer
 
-xrx@fivem:~$ cat focus.txt
-> [*] Custom Script Creator
-> [*] Server Building
-> [*] Server Optimization
-> [*] Bug Fixing
+xrx@fivem:~$ cat stack.txt
+> [*] Language      : Lua / JavaScript
+> [*] Framework     : ESX / QBCore
+> [*] Database      : MySQL (oxmysql)
+> [*] Specialty     : High-performance custom scripts
 
 xrx@fivem:~$ echo $MISSION
 > I build high-performance, immersive & fully customized FiveM servers.
@@ -40,49 +40,29 @@ xrx@fivem:~$ _
 
 ---
 
-<!-- ── SERVICES ──────────────────────────────────────────────── -->
-## <img src="https://img.shields.io/badge/-Services-0d1117?style=flat-square&logo=serverfault&logoColor=00F7FF&labelColor=000000" />
+<!-- ── TECH STACK MARQUEE ────────────────────────────────────── -->
+## <img src="https://img.shields.io/badge/-Tech_Stack-05080a?style=flat-square&logo=codefactor&logoColor=00FF41&labelColor=000000" />
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Custom%20Scripts-0d6efd?style=for-the-badge&logoColor=white&labelColor=000000"/>
-  <img src="https://img.shields.io/badge/Server%20Building-6f42c1?style=for-the-badge&logoColor=white&labelColor=000000"/>
-  <img src="https://img.shields.io/badge/Optimization-198754?style=for-the-badge&logoColor=white&labelColor=000000"/>
-  <img src="https://img.shields.io/badge/Bug%20Fixing-dc3545?style=for-the-badge&logoColor=white&labelColor=000000"/>
+  <img src="https://raw.githubusercontent.com/xrxrich/xrxrich/main/assets/marquee.svg" alt="Tech stack marquee" width="100%" />
 </p>
 
 ---
 
-<!-- ── GITHUB STATS ──────────────────────────────────────────── -->
-## <img src="https://img.shields.io/badge/-Stats-0d1117?style=flat-square&logo=github&logoColor=00F7FF&labelColor=000000" />
+<!-- ── SERVICES ──────────────────────────────────────────────── -->
+## <img src="https://img.shields.io/badge/-Services-05080a?style=flat-square&logo=serverfault&logoColor=00FF41&labelColor=000000" />
 
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=xrxrich&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=00F7FF&icon_color=F700FF&text_color=c9d1d9&ring_color=6F42C1" />
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=xrxrich&layout=compact&hide_border=true&langs_count=8&bg_color=0d1117&title_color=00F7FF&text_color=c9d1d9&border_color=6F42C1" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=xrxrich&hide_border=true&background=0d1117&stroke=6F42C1&ring=00F7FF&fire=F700FF&currStreakLabel=00F7FF&sideLabels=c9d1d9&dates=8b949e" />
-
-<br/>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=xrxrich&bg_color=0d1117&color=00F7FF&line=F700FF&point=6F42C1&area=true&hide_border=true&custom_title=Contribution%20Activity" />
-
-</div>
-
----
-
-<!-- ── CONTRIBUTION SNAKE ────────────────────────────────────── -->
-## <img src="https://img.shields.io/badge/-Contribution_Snake-0d1117?style=flat-square&logo=python&logoColor=00F7FF&labelColor=000000" />
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/xrxrich/xrxrich/output/snake-dark.svg" alt="Contribution Snake" width="100%" />
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/Custom%20Scripts-008F11?style=for-the-badge&logoColor=white&labelColor=000000"/>
+  <img src="https://img.shields.io/badge/Server%20Building-00C93A?style=for-the-badge&logoColor=white&labelColor=000000"/>
+  <img src="https://img.shields.io/badge/Optimization-00FF41?style=for-the-badge&logoColor=black&labelColor=000000"/>
+  <img src="https://img.shields.io/badge/Bug%20Fixing-39FF14?style=for-the-badge&logoColor=black&labelColor=000000"/>
+</p>
 
 ---
 
 <!-- ── LANGUAGES & TOOLS ─────────────────────────────────────── -->
-## <img src="https://img.shields.io/badge/-Languages_%26_Tools-0d1117?style=flat-square&logo=visualstudiocode&logoColor=00F7FF&labelColor=000000" />
+## <img src="https://img.shields.io/badge/-Languages_%26_Tools-05080a?style=flat-square&logo=visualstudiocode&logoColor=00FF41&labelColor=000000" />
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=lua,js,html,css,nodejs,mysql,java,blender&theme=dark" />
@@ -98,7 +78,7 @@ xrx@fivem:~$ _
 ---
 
 <!-- ── CONNECT ───────────────────────────────────────────────── -->
-## <img src="https://img.shields.io/badge/-Connect-0d1117?style=flat-square&logo=discord&logoColor=00F7FF&labelColor=000000" />
+## <img src="https://img.shields.io/badge/-Connect-05080a?style=flat-square&logo=discord&logoColor=00FF41&labelColor=000000" />
 
 <p align="center">
   <a href="https://discord.gg/JPTUPg9N9z">
@@ -108,7 +88,7 @@ xrx@fivem:~$ _
     <img src="https://img.shields.io/badge/Tebex-Store-FF6A00?style=for-the-badge&logo=shopify&logoColor=white"/>
   </a>
   <a href="https://github.com/xrxrich?tab=followers">
-    <img src="https://img.shields.io/github/followers/xrxrich?style=for-the-badge&logo=github&logoColor=white&labelColor=000000&color=00F7FF"/>
+    <img src="https://img.shields.io/github/followers/xrxrich?style=for-the-badge&logo=github&logoColor=white&labelColor=000000&color=00FF41"/>
   </a>
 </p>
 
@@ -117,14 +97,14 @@ xrx@fivem:~$ _
 <!-- ── FOOTER ────────────────────────────────────────────────── -->
 <div align="center">
 
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=4000&pause=500&color=F700FF&center=true&vCenter=true&width=600&lines=I+don't+just+make+scripts...;I+build+experiences." />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=4000&pause=500&color=00FF41&center=true&vCenter=true&width=600&lines=I+don't+just+make+scripts...;I+build+experiences." />
 
   <br/><br/>
 
-  <img src="https://komarev.com/ghpvc/?username=xrxrich&label=PROFILE+VIEWS&color=00f7ff&style=for-the-badge"/>
+  <img src="https://komarev.com/ghpvc/?username=xrxrich&label=PROFILE+VIEWS&color=00ff41&style=for-the-badge"/>
 
   <br/><br/>
 
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:f700ff,50:00f7ff,100:0d1117&section=footer&animation=twinkling" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:00FF41,55:008F11,100:000000&section=footer&animation=twinkling" />
 
 </div>
